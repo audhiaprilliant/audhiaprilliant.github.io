@@ -12,7 +12,8 @@ I like explaining data and code to people who are just starting. Here are the wo
 {% assign kind = parts[0] %}
 {% assign heading = parts[1] %}
 {% if kind == "facilitator" %}
-  {% assign items = site.data.talks | where_exp: "t", "t.kind == 'facilitator' or t.kind == 'moderator'" %}
+  {% assign moderators = site.data.talks | where: "kind", "moderator" %}
+  {% assign items = site.data.talks | where: "kind", "facilitator" | concat: moderators %}
 {% elsif kind == "moderator" %}
   {% continue %}
 {% else %}
