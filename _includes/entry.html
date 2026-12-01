@@ -1,0 +1,8 @@
+{%- assign entry_url = include.url -%}
+{%- unless entry_url contains "://" -%}{%- assign entry_url = entry_url | relative_url -%}{%- endunless -%}
+<div class="entry">
+  {%- if include.date %}<span class="entry-date">{{ include.date | date: "%Y-%m-%d" }}</span>{% endif -%}
+  {%- if include.tag %} <span class="entry-tag">#{{ include.tag }}</span>{% endif %}
+  <a class="entry-title" href="{{ entry_url }}"{% if include.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ include.title }}</a>
+  {%- if include.meta %} <span class="entry-meta">{{ include.meta }}</span>{% endif %}
+</div>

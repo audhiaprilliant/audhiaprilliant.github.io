@@ -17,10 +17,4 @@ Overall, the workshop was very successful. The participants learned useful pract
 ### Module for self-learning
 To help participants learn on their own, I created a module in Bahasa Indonesia. This was based on the workshop’s duration and topics. The module gives a complete guide to the subject and helps students continue learning independently.
 
-<a href="{{ site.baseurl }}/assets/docs/RStudio as a Statistical Analysis Tool - Biochemistry.pdf" target="_blank" style="display: flex; align-items: center; border: 1px solid #d1d5db; border-radius: 8px; padding: 16px; text-decoration: none; color: inherit; transition: background 0.2s;">
-<img src="{{ site.baseurl }}/assets/images/intro-rstudio.png" style="width: 80px; height: auto; border: 1px solid #e5e7eb; margin-right: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-<div>
-<strong style="display: block; font-size: 1.1em; color: #c05621;">Introduction to RStudio</strong>
-<span style="color: #6b7280; font-size: 0.9em;">PDF Document • 649 KB</span>
-</div>
-<!-- </a> -->
+{% include link-card.html href="/assets/docs/RStudio as a Statistical Analysis Tool - Biochemistry.pdf" thumb="/assets/images/intro-rstudio.png" title="Introduction to RStudio" meta="PDF Document • 649 KB" %}

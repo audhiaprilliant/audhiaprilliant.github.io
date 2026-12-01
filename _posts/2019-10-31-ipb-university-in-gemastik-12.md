@@ -16,13 +16,7 @@ Meanwhile, the Danakirti team got the honourable mention medals in the ICT Busin
 
 And in Data Mining division, the IPB University team also won the honourable mention medals with a team consisting of Willyam, Faldi Sulistiawan, and Audhi Aprilliant with supervisor lecturer Dr. Imas S Sitanggang. They carried out the Identification of Potential Areas and Estimation of Wind Power Potential in East Nusa Tenggara (NTT) using the Deep Neural Network. (dh / zul)
 
-<a href="https://www.youtube.com/watch?v=hMADFW1eO-0" target="_blank" style="display: flex; align-items: center; border: 1px solid #d1d5db; border-radius: 8px; padding: 16px; text-decoration: none; color: inherit; transition: background 0.2s;">
-<img src="https://i.ytimg.com/vi/hMADFW1eO-0/mqdefault.jpg" style="width: 80px; height: auto; border: 1px solid #e5e7eb; border-radius: 4px; margin-right: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-<div>
-<strong style="display: block; font-size: 1.1em; color: #c05621;">Penutupan GemasTIK XII</strong>
-<span style="color: #6b7280; font-size: 0.9em;">YouTube Video • Telkom University</span>
-</div>
-<!-- </a> -->
+{% include link-card.html href="https://www.youtube.com/watch?v=hMADFW1eO-0" thumb="https://i.ytimg.com/vi/hMADFW1eO-0/mqdefault.jpg" title="Penutupan GemasTIK XII" meta="YouTube Video • Telkom University" %}
 
 * [IPB University](https://ipb.ac.id/news/index/2019/10/tiga-tim-mahasiswa-ipb-university-raih-juara-di-gemastik-xii-2019/db00044cce70b0902702c743437f610d){:target="_blank" rel="noopener noreferrer"}
 * [Radar Bogor](http://www.radarbogor.id/2019/10/30/tiga-tim-mahasiswa-ipb-university-raih-juara-di-gemastik-xii-2019/){:target="_blank" rel="noopener noreferrer"}

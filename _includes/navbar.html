@@ -1,19 +1,16 @@
-<div class="navbar">
-    <a class="site-title" href="{{ site.url }}{{ site.baseurl}}/">{{ site.title }}</a>
+<header class="navbar">
+    <a class="site-title" href="{{ '/' | relative_url }}"><span class="prompt">{{ site.prompt }}</span><span class="cursor" aria-hidden="true">▍</span></a>
 
-    <ul class="pull-right">
+    <nav class="nav-links" aria-label="Main">
         {% for x in site.navbar %}
-        <li class="pull-left">
             {% if x.absolute-link %}
                 {% assign x-url = x.absolute-link %}
             {% else %}
-                {% assign x-url = site.url | append: site.baseurl | append: "/" | append: x.link %}
+                {% assign x-url = "/" | append: x.link | relative_url %}
             {% endif %}
-            <a href="{{ x-url }}">{{ x.name }}</a>
-            {% if forloop.last == false %}/{% endif %}
-        </li>
+            {% assign x-path = "/" | append: x.link %}
+            <a href="{{ x-url }}"{% if page.url == x-path %} class="active" aria-current="page"{% endif %}>{{ x.name }}</a>{% unless forloop.last %}<span class="sep">/</span>{% endunless %}
         {% endfor %}
-    </ul>
-
-    <hr>
-</div>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">[<span class="t-light">light</span>|<span class="t-dark">dark</span>]</button>
+    </nav>
+</header>

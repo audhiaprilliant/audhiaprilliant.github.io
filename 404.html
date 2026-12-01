@@ -1,19 +1,17 @@
 ---
 layout: default
 permalink: /404.html
+title: "404"
+sitemap: false
 ---
-<div style="text-align: center; margin-top: 15vh; margin-bottom: 15vh;">
-  
-  <h1 style="font-size: 4rem; color: #c4633a; margin-bottom: 0;">404</h1>
-  
-  <p style="font-size: 1.2rem; color: #6b7280; margin-top: 10px;">
-    Oops! It looks like the page you are looking for has been moved, deleted, or never existed in the first place.
-  </p>
+<div class="notfound">
+<pre><code>$ cd <span id="req-path">this-page</span>
+<span class="err">bash: cd: no such file or directory</span>
 
-  <div style="margin-top: 3em;">
-    <a href="{{ site.baseurl }}/" style="border: 1px solid #c4633a; padding: 10px 20px; border-radius: 4px; font-weight: bold; transition: all 0.2s;">
-      &larr; Return to Homepage
-    </a>
-  </div>
-
+$ suggest --next
+  → <a href="{{ '/' | relative_url }}">about</a>
+  → <a href="{{ '/blog/' | relative_url }}">blog</a>
+  → <a href="{{ '/talks/' | relative_url }}">talks</a></code></pre>
+<p class="muted">This page was moved or deleted, or it never existed.</p>
 </div>
+<script>document.getElementById("req-path").textContent = window.location.pathname;</script>

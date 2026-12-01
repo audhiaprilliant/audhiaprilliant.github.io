@@ -1,0 +1,65 @@
+- when: "2026"
+  kind: talk
+  title: "AI Agents for Everyone"
+  event: "Internal webinar, Dattabot (90 min)"
+  audience: "Technical and non-technical colleagues"
+- when: "2026"
+  kind: mentor
+  title: "Python Foundations for Data Analysis"
+  event: "HaloCamp Bootcamp"
+  audience: "Bootcamp participants"
+- when: "2025"
+  kind: mentor
+  title: "Introduction to Statistics and A/B Testing"
+  event: "HaloCamp Bootcamp"
+  audience: "Bootcamp participants"
+- date: 2024-01-01
+  when: "2024"
+  kind: talk
+  title: "SME credit scoring with synthetic data (CopulaGAN)"
+  event: "Bank Indonesia Hackathon 2024"
+  audience: "Proof-of-concept pitch"
+- date: 2023-03-18
+  kind: talk
+  title: "Introduction to Infographic"
+  event: "Satria Data 2023 preparation forum"
+  audience: "Students preparing for the infographic category"
+  slides: "assets/docs/Introduction to Infographic.pdf"
+  post: 2023-05-19-introduction-to-infographic
+- date: 2022-04-19
+  kind: facilitator
+  title: "Data Literacy for Better Policy"
+  event: "Data Science Learning Studio 2022, Indonesian Data Science Community"
+  audience: "Fresh graduates, government and NGO professionals"
+  post: 2022-04-19-data-science-learning-studio
+- date: 2021-04-18
+  kind: workshop
+  title: "RStudio as a Statistical Analysis Tool"
+  event: "EDTA, Department of Biochemistry, IPB University"
+  audience: "50 third-year undergraduates"
+  slides: "assets/docs/RStudio as a Statistical Analysis Tool - Biochemistry.pdf"
+  post: 2021-04-18-rstudio-workshop
+- date: 2021-03-18
+  kind: moderator
+  title: "Sentiment Analysis in Market Research"
+  event: "Statistics Academy 2021, Gamma Sigma Beta IPB"
+  audience: "Statistics students"
+  video: https://www.youtube.com/watch?v=Un5wqRA8wpU
+  post: 2021-03-18-introduction-to-sentiment-analysis
+- date: 2020-07-18
+  kind: workshop
+  title: "Introduction to Git and GitHub"
+  event: "Git & GitHub workshop"
+  slides: "assets/docs/Introduction to Git.pdf"
+  post: 2020-07-18-introduction-to-git
+- date: 2022-01-23
+  kind: doc
+  title: "Genetic Algorithm: step-by-step manual calculation"
+  event: "Write-up / handout"
+  slides: "assets/docs/Genetic Algorithm Calculations - Github Blog.pdf"
+  post: 2022-01-23-genetic-algorithm
+- date: 2020-06-27
+  kind: doc
+  title: "Apache Airflow: setup and principles"
+  event: "Write-up / handout"
+  post: 2020-06-27-airflow-documentation

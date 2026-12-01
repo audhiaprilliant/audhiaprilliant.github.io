@@ -1,0 +1,11 @@
+{%- assign card_href = include.href -%}
+{%- unless card_href contains "://" -%}{%- assign card_href = card_href | relative_url -%}{%- endunless -%}
+{%- assign card_thumb = include.thumb -%}
+{%- if card_thumb -%}{%- unless card_thumb contains "://" -%}{%- assign card_thumb = card_thumb | relative_url -%}{%- endunless -%}{%- endif -%}
+<a class="link-card" href="{{ card_href }}" target="_blank" rel="noopener noreferrer">
+  {%- if card_thumb %}<img src="{{ card_thumb }}" alt="" loading="lazy">{% endif %}
+  <span class="link-card-body">
+    <strong>{{ include.title }}</strong>
+    {%- if include.meta %}<span class="link-card-meta">{{ include.meta }}</span>{% endif %}
+  </span>
+</a>

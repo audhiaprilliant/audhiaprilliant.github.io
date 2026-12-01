@@ -1,0 +1,58 @@
+- company: Dattabot
+  role: Data Scientist Consultant
+  type: Full time
+  location: Jakarta
+  start: Sep 2020
+  end: Present
+  current: true
+  points:
+    - "Build pipelines that turn SAP stock movement data into a graph, so we can trace palm-oil products from the mill to the refinery to the buyer (for EUDR, RSPO and ISCC)."
+    - "Rewrote a large production pipeline (about 25k lines) as a clean Python package with 170+ tests, without changing its results. It now runs on AWS ECS Fargate."
+    - "Built an AI agent that runs on local LLMs and finds out why a traceability chain is broken. Client data stays inside the company."
+    - "Worked with 15+ clients in logistics, agriculture, supply chain and banking. Made some pipelines up to 200% faster and cut memory use by 40-60%."
+  skills: [Python, SQL, PostgreSQL, Dgraph, LangGraph, AWS ECS, Docker, Power BI]
+
+- company: Way! Consulting
+  role: Head of Data Solutions
+  type: Freelance
+  location: Jakarta
+  start: Sep 2022
+  end: Jul 2024
+  points:
+    - "Led a team of data analysts and finished 5+ projects in market research, customer experience and remote sensing."
+    - "Worked with the business team to plan projects, timelines and people, and wrote proposals for 5 new projects."
+    - "Made a credit scoring demo for small businesses using synthetic data (CopulaGAN) and presented it at the Bank Indonesia Hackathon 2024."
+  skills: [Python, QGIS, Power BI, LLM]
+
+- company: Towards Data Science (Medium)
+  role: Content Writer
+  type: Freelance
+  location: Remote
+  start: Sep 2020
+  end: Dec 2023
+  points:
+    - "Wrote 50+ articles about data science, statistics and programming."
+    - "Got more than 400,000 views and 2,000 followers, with about 400 views per day for three years."
+  skills: [Writing, Research, SEO]
+
+- company: LinkAja
+  role: Data Solution Engineer Associate
+  type: Full time
+  location: Jakarta
+  start: Apr 2020
+  end: Jul 2020
+  points:
+    - "Collected GCP IAM policy logs in BigQuery, so the team could see who gave roles or created service accounts."
+    - "Scheduled the jobs with Apache Airflow and helped the Big Data team with ad-hoc data requests."
+  skills: [GCP, BigQuery, Airflow, Docker, Python]
+
+- company: Iris Worldwide
+  role: Data Analyst
+  type: Internship
+  location: Jakarta
+  start: Jun 2019
+  end: Aug 2019
+  points:
+    - "Automated data collection and cleaned messy CRM data."
+    - "Made slow SQL queries faster, so reports were ready sooner."
+  skills: [R, SQL, Google Analytics, Excel]

@@ -20,10 +20,4 @@ The material I used was based on a guide called "How to Make an Infographic - A 
 ### Module for self-learning
 To support students further, I also organized the material into a simple module that can be used for self-learning, especially for those preparing for the infographic competition.
 
-<a href="{{ site.baseurl }}/assets/docs/Introduction to Infographic.pdf" target="_blank" style="display: flex; align-items: center; border: 1px solid #d1d5db; border-radius: 8px; padding: 16px; text-decoration: none; color: inherit; transition: background 0.2s;">
-<img src="{{ site.baseurl }}/assets/images/intro-infographic.png" style="width: 80px; height: auto; border: 1px solid #e5e7eb; margin-right: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-<div>
-<strong style="display: block; font-size: 1.1em; color: #c05621;">Introduction to Infographic</strong>
-<span style="color: #6b7280; font-size: 0.9em;">PDF Document • 5,770 KB</span>
-</div>
-<!-- </a> -->
+{% include link-card.html href="/assets/docs/Introduction to Infographic.pdf" thumb="/assets/images/intro-infographic.png" title="Introduction to Infographic" meta="PDF Document • 5,770 KB" %}

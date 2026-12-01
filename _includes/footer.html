@@ -1,8 +1,23 @@
-<div class="footer">
-    {% if page.url == "/" and site.footer_only_homepage %}
-        <hr>
-        <a href="{{ site.footer_url }}">{{ site.footer_text }}</a>
-    {% else %}
-        <br>
-    {% endif %}
-</div>
+<footer class="footer">
+    <hr>
+    <p>
+        {{ site.footer_text }}
+        {% for l in site.links %} · <a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ l.name }}</a>{% endfor %}
+        · <a href="{{ '/feed.xml' | relative_url }}">rss</a>
+        · <a href="{{ '/uses/' | relative_url }}">uses</a>
+    </p>
+    <p class="muted small">built with jekyll · theme based on <a href="https://github.com/ankitsultana/researcher" target="_blank" rel="noopener noreferrer">researcher</a></p>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.querySelector(".theme-toggle");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var root = document.documentElement;
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+  })();
+</script>

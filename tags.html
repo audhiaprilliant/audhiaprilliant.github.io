@@ -1,17 +1,14 @@
 ---
 layout: default
+title: Tags
 permalink: /tags/
+lead: "$ grep -r --tags ."
 ---
 
-<ul>
-    {% for tag in site.tags %}
-        <li id="{{ tag[0] }}">
-            <b>{{ tag[0] }}</b>
-        </li>
-        {% for post in tag[1] %}
-            {{ post.date | date:"%Y-%m-%d" }} &raquo; <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
-            <br>
-        {% endfor %}
-        <br>
+{% assign tags = site.tags | sort %}
+{% for tag in tags %}
+    <h2 id="{{ tag[0] | slugify }}">{{ tag[0] }} <span class="muted small">({{ tag[1].size }})</span></h2>
+    {% for post in tag[1] %}
+        {% include entry.html date=post.date title=post.title url=post.url %}
     {% endfor %}
-</ul>
+{% endfor %}

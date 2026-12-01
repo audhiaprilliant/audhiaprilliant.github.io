@@ -1,26 +1,73 @@
 title: Audhi Aprilliant
-author: audhi
-subtitle: Unlock the power of data
+author: Audhi Aprilliant
+subtitle: Data scientist & Python programmer. Notes on simulation, ML, ETL, Bayesian modeling and LLMs.
+description: Data scientist & Python programmer. Notes on simulation, ML, ETL, Bayesian modeling and LLMs.
+prompt: "audhi@data:~$"
 
 url: "https://audhiaprilliant.github.io"
 baseurl: ""
+lang: en
 
-footer_only_homepage: true
-footer_url: "https://github.com/ankitsultana/researcher"
-footer_text: "© 2026 Audhi Aprilliant powered by Jekyll"
+footer_text: "© 2026 Audhi Aprilliant"
 
 profile-picture: assets/images/avatar.png
 favicon_location: assets/images/favicon.ico
+
+logo: /assets/images/avatar.png
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/avatar.png
+
+social:
+  name: Audhi Aprilliant
+  links:
+    - https://id.linkedin.com/in/audhiaprilliant
+    - https://audhiaprilliant.medium.com
+    - https://github.com/audhiaprilliant
+
+links:
+  - name: github
+    url: "https://github.com/audhiaprilliant"
+  - name: linkedin
+    url: "https://id.linkedin.com/in/audhiaprilliant"
+  - name: medium
+    url: "https://audhiaprilliant.medium.com"
 
 permalink: /:year-:month-:day-:title/
 sass:
     style: compressed
     sass_dir: css
 
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - temp/
+  - _Gemfile.lock
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+
 navbar:
- - name: "About"
+ - name: "about"
    link: ""
- - name: "Blog"
+ - name: "blog"
    link: "blog/"
- - name: "Reading"
-   link: "books"
+ - name: "cv"
+   link: "cv/"
+ - name: "talks"
+   link: "talks/"
+ - name: "reading"
+   link: "books/"
+ - name: "now"
+   link: "now/"

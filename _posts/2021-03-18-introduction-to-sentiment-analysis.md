@@ -12,10 +12,4 @@ As a moderator, I managed the discussion between the speaker, Rahmanu Ganesya, a
 
 During the discussion, we talked about why sentiment analysis is important in market research, how to build a model, how to use the right data, and how to understand the results. The event gave participants useful practical experience and knowledge in both market research and machine learning.
 
-<a href="https://www.youtube.com/watch?v=Un5wqRA8wpU" target="_blank" style="display: flex; align-items: center; border: 1px solid #d1d5db; border-radius: 8px; padding: 16px; text-decoration: none; color: inherit; transition: background 0.2s;">
-<img src="https://i.ytimg.com/vi/Un5wqRA8wpU/mqdefault.jpg" style="width: 80px; height: auto; border: 1px solid #e5e7eb; border-radius: 4px; margin-right: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-<div>
-<strong style="display: block; font-size: 1.1em; color: #c05621;">Statistics Academy Sesi II (Recorded)</strong>
-<span style="color: #6b7280; font-size: 0.9em;">YouTube Video • Gamma Sigma Beta IPB</span>
-</div>
-<!-- </a> -->
+{% include link-card.html href="https://www.youtube.com/watch?v=Un5wqRA8wpU" thumb="https://i.ytimg.com/vi/Un5wqRA8wpU/mqdefault.jpg" title="Statistics Academy Sesi II (Recorded)" meta="YouTube Video • Gamma Sigma Beta IPB" %}

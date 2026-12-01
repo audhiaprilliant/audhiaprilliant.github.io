@@ -15,13 +15,7 @@ One common use of the Genetic Algorithm is in clustering. It can help find bette
 ### Manual Calculation
 To understand the manual calculation in the Genetic Algorithm, you can follow the steps provided in the documentation.
 
-<a href="{{ site.baseurl }}/assets/docs/Genetic Algorithm Calculations - Github Blog.pdf" target="_blank" style="display: flex; align-items: center; border: 1px solid #d1d5db; border-radius: 8px; padding: 16px; text-decoration: none; color: inherit; transition: background 0.2s;">
-<img src="{{ site.baseurl }}/assets/images/genetic-algorithm.png" style="width: 80px; height: auto; border: 1px solid #e5e7eb; margin-right: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-<div>
-<strong style="display: block; font-size: 1.1em; color: #c05621;">Genetic Algorithm Calculations</strong>
-<span style="color: #6b7280; font-size: 0.9em;">PDF Document • 121 KB</span>
-</div>
-<!-- </a> -->
+{% include link-card.html href="/assets/docs/Genetic Algorithm Calculations - Github Blog.pdf" thumb="/assets/images/genetic-algorithm.png" title="Genetic Algorithm Calculations" meta="PDF Document • 121 KB" %}
 
 ### Full article
 You can read full article at [Medium](https://audhiaprilliant.medium.com/the-step-by-step-manual-calculation-of-genetic-algorithm-for-optimization-477dad521a1b){:target="_blank" rel="noopener noreferrer"}
