@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "Data Analysis Competition"
-subtitle: First medal in competition
+title: "Data Analysis Competition 2019"
+subtitle: "Four hours, one laptop, and my first medal"
 author: audhi
 categories: [ article ]
 tags: [ data analytics ]

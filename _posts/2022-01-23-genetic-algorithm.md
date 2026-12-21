@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "The Genetic Algorithm"
-subtitle: Maths behind genetic algorithm
+title: "The Genetic Algorithm, Step by Step"
+subtitle: "Doing the maths by hand, from selection to mutation"
 author: audhi
 categories: [ article ]
 tags: [ algorithm ]

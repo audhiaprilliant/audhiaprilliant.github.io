@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "R and RStudio Workshop"
-subtitle: Teaching Biochemistry class
+title: "R and RStudio for Biochemistry Students"
+subtitle: "EDA, ANOVA and the Tukey test for 50 students"
 author: audhi
 categories: [ talk ]
 tags: [ statistics ]

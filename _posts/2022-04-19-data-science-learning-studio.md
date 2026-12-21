@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "DSLS 2022 by DSI"
-subtitle: "First time facilitator"
+title: "DSLS 2022: Data Literacy for Better Policy"
+subtitle: "My first time as a facilitator, and a new way to use Stack Overflow"
 author: audhi
 categories: [ talk ]
 tags: [ data analytics ]

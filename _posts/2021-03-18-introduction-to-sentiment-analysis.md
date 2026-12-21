@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "Sentiment Analysis 101"
-subtitle: Moderator in action...
+title: "Sentiment Analysis in Market Research"
+subtitle: "My turn as moderator at Statistics Academy 2021"
 author: audhi
 categories: [ talk ]
 tags: [ machine learning ]

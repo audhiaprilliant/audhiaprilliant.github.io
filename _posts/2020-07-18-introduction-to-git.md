@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "Intro to Git and GitHub"
-subtitle: pull, add, commit, push, repeat
+title: "Git and GitHub for Beginners"
+subtitle: "A simple guide from my workshop, free to download"
 author: audhi
 categories: [ talk ]
 tags: [ programming ]

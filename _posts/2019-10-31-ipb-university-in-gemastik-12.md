@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "Goes to GEMASTIK XII"
-subtitle: Goes to Tel-U, we're so ready
+title: "GEMASTIK XII: IPB Brings Home Three Medals"
+subtitle: "Our wind power project won an honourable mention"
 author: audhi
 categories: [ article ]
 tags: [ data analytics ]

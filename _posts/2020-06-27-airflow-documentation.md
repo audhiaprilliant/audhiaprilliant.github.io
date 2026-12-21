@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "Intro to Apache Airflow"
-subtitle: Pipelines made simple with Airflow
+title: "Getting Started with Apache Airflow"
+subtitle: "Workflows as code, and how to install it"
 author: audhi
 categories: [ article ]
 tags: [ programming ]

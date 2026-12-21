@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "Intro to Infographic"
-subtitle: "Preparation for Satria Data 2023"
+title: "How to Make a Good Infographic"
+subtitle: "A 2-hour talk for Satria Data 2023 students"
 author: audhi
 categories: [ talk ]
 tags: [ data analytics ]

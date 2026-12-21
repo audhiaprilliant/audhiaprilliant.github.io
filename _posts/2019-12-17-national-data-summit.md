@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "National Data Summit"
-subtitle: From Gemastik to NDS competition
+title: "National Data Summit 2019"
+subtitle: "Our wind power model won first place"
 author: audhi
 categories: [ article ]
 tags: [ data analytics ]
