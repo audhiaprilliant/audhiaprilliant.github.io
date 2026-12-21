@@ -228,6 +228,13 @@ hr {
     }
 }
 
+// Math (MathJax): let wide display formulas scroll instead of overflowing
+mjx-container[display="true"] {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+}
+
 figure.editorial {
     margin: 2.5em 0;
     text-align: center;
