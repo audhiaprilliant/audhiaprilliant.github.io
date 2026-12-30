@@ -29,6 +29,6 @@ Indonesia is prone to earthquakes and tsunamis due to moving tectonic plates. Ea
 Faldi added, *"Our data analysis aims to solve problems clearly, correctly, and have a positive impact."*
 
 * [IPB University](https://ipb.ac.id/news/index/2019/11/process-big-data-become-useful-information-three-ipb-university-teams-win-national-data-summit/342f5de63f3c2c35af432f32ce959cd8){:target="_blank" rel="noopener noreferrer"}
-* [FMIPA IPB University](http://fmipa.ipb.ac.id/national-data-summit-digital-business-ecosystem-research-center-telkom-university/){:target="_blank" rel="noopener noreferrer"}
+* [FMIPA IPB University](https://web.archive.org/web/20200630184310/http://fmipa.ipb.ac.id/national-data-summit-digital-business-ecosystem-research-center-telkom-university/){:target="_blank" rel="noopener noreferrer"}
 * [Kumparan](https://kumparan.com/news-release-ipb/olah-big-data-tiga-tim-ipb-university-juarai-national-data-summit-1sIpNg3oIbM){:target="_blank" rel="noopener noreferrer"}
 * [Bogor Update](https://bogorupdate.com/2019/11/24/olah-big-data-jadi-informasi-berguna-ipb-university-juarai-national-data-summit/){:target="_blank" rel="noopener noreferrer"}

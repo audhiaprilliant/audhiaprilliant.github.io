@@ -12,11 +12,6 @@ During the session, I explained what infographics are, different types of infogr
 
 The material I used was based on a guide called "How to Make an Infographic - A Visual Guide for Beginners" by Visme. I adapted the content to make it easier for students to follow and useful for their competition preparation.
 
-<!-- <figure class="editorial">
-  <img src="{{ site.baseurl }}/assets/images/a.png" alt="Architecture Diagram" />
-  <figcaption>Figure 1: Introduction to Infographic</figcaption>
-</figure> -->
-
 ### Module for self-learning
 To support students further, I also organized the material into a simple module that can be used for self-learning, especially for those preparing for the infographic competition.
 
