@@ -37,7 +37,7 @@ There are two common ways to do this.
 
 **Object-based** (people call it GEOBIA). First, you group neighbouring pixels that look similar into small areas called **segments**. Then you classify each segment as one object. This is closer to how we see: we see "a field", not 10,000 green dots.
 
-I tried both. The pixel-based notebook never got to the end (more on that later), so most of this post is about the object-based version. I followed a very clear two-part tutorial from opensourceoptions.com.
+I tried both. The pixel-based version never got to the end (more on that later), so most of this post is about the object-based version. I followed a very clear two-part tutorial from opensourceoptions.com.
 
 ### Step 1: cut the image into segments
 
@@ -152,7 +152,7 @@ The cloud polygons were big, so they produced many more segments than the small 
 
 **3. Only three bands.** With only the visible colors, a young rice field and a forest can look quite similar. Many land studies use the near-infrared band, because healthy plants reflect a lot of it.
 
-**4. I copied tutorial code without checking it.** In the pixel-based notebook, I copied a line from a tutorial that used a different satellite. That line expects a special cloud-mask band in the third position. My image doesn't have one, so the line quietly removed my third color band. No error, no warning. It only showed up later, when the code was read line by line.
+**4. I copied tutorial code without checking it.** In the pixel-based code, I copied a line from a tutorial that used a different satellite. That line expects a special cloud-mask band in the third position. My image doesn't have one, so the line quietly removed my third color band. No error, no warning. It only showed up later, when the code was read line by line.
 
 ### What I would do next
 

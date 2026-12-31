@@ -135,7 +135,7 @@ for node in topo_order:
     )
 ```
 
-(The notebook computes `delta_days` from the two process dates of each edge. I simplified that line here.)
+(The full code computes `delta_days` from the two process dates of each edge. I simplified that line here.)
 
 ### What the numbers say
 

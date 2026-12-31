@@ -13,7 +13,7 @@ In 2024, my team entered the Bank Indonesia Hackathon with a proposal about this
 
 Our idea was to start where the data already exists: cooperatives (*koperasi*) and rural banks (BPR). They hold years of small loans and savings. But that data is personal, and the law, rightly, makes it hard to share. So we asked: what if we share a **synthetic copy** of the data instead?
 
-This post explains how to make such a copy with **CopulaGAN**, using the code from one of my notebooks. I will also show how I checked the result. The checks gave me an answer that I did not expect, and I think it is the most useful part.
+This post explains how to make such a copy with **CopulaGAN**, using my own code. I will also show how I checked the result. The checks gave me an answer that I did not expect, and I think it is the most useful part.
 
 ### Why credit scoring needs data
 
@@ -52,7 +52,7 @@ With a default rate of $$p = 0.30$$ and $$n = 700$$ real loans, SE is 0.017, so 
 
 ### The data we used
 
-For the prototype, we used the German Credit dataset from the UCI Machine Learning Repository. It has 1,000 loans, each with 20 attributes and a label: good or bad. I kept 15 of the 20 attributes after feature selection. In my notebooks, they are named `att0` to `att19`. The ones that matter for this post are:
+For the prototype, we used the German Credit dataset from the UCI Machine Learning Repository. It has 1,000 loans, each with 20 attributes and a label: good or bad. I kept 15 of the 20 attributes after feature selection. In my code, they are named `att0` to `att19`. The ones that matter for this post are:
 
 | Column | Meaning |
 |---|---|
@@ -65,7 +65,7 @@ For the prototype, we used the German Credit dataset from the UCI Machine Learni
 
 An important decision: I used only **700 loans** to train the generator. The other **300** are a hold-out set (we called it the OOT set, short for *out-of-time*, a common name in credit scoring), and the generator never saw them. Later we will use them as a fair test. If you let the generator see your test data, every result after that is meaningless.
 
-Here are the first rows of the real training data and of the synthetic data that came out of the notebook (six columns):
+Here are the first rows of the real training data and of the synthetic data that came out of the model (six columns):
 
 | Real | `att1` | `att4` | `att7` | `att12` | `att0` | `label` |
 |---|---|---|---|---|---|---|

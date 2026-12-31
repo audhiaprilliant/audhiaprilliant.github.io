@@ -10,7 +10,7 @@ A cleaning script that took half a minute last year now takes much longer, becau
 
 I did not want to choose by opinion. So I wrote one realistic preprocessing pipeline, ran it with all three tools on simulated data, and measured the **running time** and the **memory**. I also checked that all tools give the **same answer**, because a fast wrong result is useless.
 
-The short version: Polars was the fastest, DuckDB came second (and it is very good as one SQL script), and pandas was the slowest, by a lot at two million rows. But the details are more interesting than the ranking, so let me show them. The code is in one project folder (a simulator, a runner and three notebooks), so the whole test can be repeated.
+The short version: Polars was the fastest, DuckDB came second (and it is very good as one SQL script), and pandas was the slowest, by a lot at two million rows. But the details are more interesting than the ranking, so let me show them.
 
 ### The three tools
 

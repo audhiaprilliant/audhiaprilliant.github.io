@@ -25,7 +25,7 @@ In my project, the model uses direct trips: each trip goes from the depot to **o
 
 That is a *vehicle assignment* problem, a close cousin of the VRP. It can be written as an **integer linear program**, and a solver can find the best answer.
 
-Why not just try everything? One of my notebooks starts with exactly this idea: list all possible groups of items. For five items (A to E), it prints 31 groups. It looks fine, but the number doubles with each new item:
+Why not just try everything? I started with exactly this idea: list all possible groups of items. For five items (A to E), the code prints 31 groups. It looks fine, but the number doubles with each new item:
 
 <figure class="editorial">
   <img src="{{ site.baseurl }}/assets/images/vrp-combinations.png" alt="Number of possible groups of distributors, 2 to the power n minus 1, growing from 31 for 5 distributors to over a billion for 30" />
@@ -209,7 +209,7 @@ model += pulp.lpSum(cap[i] * x[i, j] for i in V for j in D) <= 1.2 * dem.sum()
 
 I ran it on the 87 trucks. This is a harder problem for the solver. Many trucks of the same type are identical, so there are huge numbers of equal solutions, and the solver wastes time looking at all of them. After 90 seconds, it had a good plan; I let it run for seven minutes, and it found nothing better. (It could not *prove* the plan was the best, but the best possible value was at most 0.7% lower.)
 
-The notebooks use a trick to speed this up: solve once with all trucks, keep only the trucks that were used, and solve again with this smaller set. In the sample, it reduced the plan from 22 trucks to 21, and the second run took about ten seconds. Here is the day of each truck in the second plan (the order of the trips in a day is my choice, because the model only knows the total hours):
+I used a trick to speed this up: solve once with all trucks, keep only the trucks that were used, and solve again with this smaller set. In the sample, it reduced the plan from 22 trucks to 21, and the second run took about ten seconds. Here is the day of each truck in the second plan (the order of the trips in a day is my choice, because the model only knows the total hours):
 
 <figure class="editorial">
   <img src="{{ site.baseurl }}/assets/images/vrp-intown-day-plan.png" alt="Day plan of 21 own trucks, drawn as bars of trips to distributors over an 8-hour working day. Fifteen trucks are full for the whole day" />

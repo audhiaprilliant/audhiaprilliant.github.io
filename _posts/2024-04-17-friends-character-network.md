@@ -39,7 +39,7 @@ I also split labels with many names into single characters, and I dropped group 
 | Pairs of characters sharing a scene (all scenes) | 13,075 |
 | Lines of dialogue given to a known character | 87.8% |
 
-The rest of the lines belong to minor characters, like waiters or one-time dates. I did the work in five notebooks, one for each step: preprocessing, exploration, network construction, visualization and relationship analysis.
+The rest of the lines belong to minor characters, like waiters or one-time dates. I did the work in five steps: preprocessing, exploration, network construction, visualization and relationship analysis.
 
 ### How to measure a relationship
 
